@@ -12,15 +12,23 @@
     <link rel="preload" as="image" href="./art/portrait-squire.webp" />
     <link rel="preload" as="image" href="./art/portrait-witch.webp" />
     <link rel="preload" as="image" href="./art/portrait-champion.webp" />
-    <style>.tabletop-bg{z-index:0;pointer-events:none;image-rendering:pixelated;image-rendering:crisp-edges;background-color:#1a120e;background-image:url(./art/bg-tabletop.webp);background-position:0 0;background-repeat:repeat;background-size:640px 360px;position:fixed;inset:0}</style>
+    <script>
+      try {
+        var savedTheme = localStorage.getItem('rh_theme_v1');
+        if (savedTheme === 'forge' || savedTheme === 'lab' || savedTheme === 'tavern') {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (e) {}
+    </script>
+    <style>.tabletop-bg{z-index:0;pointer-events:none;background-color:var(--bg,#1a120e);image-rendering:pixelated;image-rendering:crisp-edges;background-image:url(./art/bg-tabletop.webp);background-position:0 0;background-repeat:repeat;background-size:640px 360px;position:fixed;inset:0}</style>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&family=Manrope:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-CUh6eQVu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CxX1R75R.css">
+    <script type="module" crossorigin src="./assets/index-UJpcxHZQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BskNShxV.css">
   </head>
   <body>
     <div class="tabletop-bg" aria-hidden="true"></div>
